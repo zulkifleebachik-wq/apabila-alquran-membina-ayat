@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Apabila Al-Quran Membina Ayat</title>
+<title>Keindahan Al-Quran pada Kepelbagaian Binaan Ayat</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -272,7 +272,7 @@ ol.ruj a{display:inline-block;padding:4px 2px}
 </head>
 <body class="kulit">
 <div id="buku">
-<div id="bar"><button id="bLaci" aria-label="Kandungan">☰</button><b id="tajukBar">Apabila Al-Quran Membina Ayat</b><span class="bhs"><button data-l="ms">BM</button><button data-l="en">EN</button></span><button id="bKulit"><span class="ms">Kulit</span><span class="en" lang="en">Cover</span></button></div>
+<div id="bar"><button id="bLaci" aria-label="Kandungan">☰</button><b id="tajukBar">Keindahan Al-Quran pada Kepelbagaian Binaan Ayat</b><span class="bhs"><button data-l="ms">BM</button><button data-l="en">EN</button></span><button id="bKulit"><span class="ms">Kulit</span><span class="en" lang="en">Cover</span></button></div>
 <div id="maju"><i></i></div>
 <main>
 
@@ -284,7 +284,7 @@ ol.ruj a{display:inline-block;padding:4px 2px}
   <span class="tanya" style="bottom:2%;right:5%;animation-delay:-4s;font-size:300px">ج</span>
   <div class="siri"><span class="ms">Keajaiban Bahasa Al-Quran · Balāghah Mudah</span><span class="en" lang="en">The Qur’an’s Language · Balāghah Made Easy</span></div>
   <div class="bulat"><span>ج</span></div>
-  <h1><span class="ms">Apabila <span class="nb">Al-Quran</span> <em>Membina Ayat</em></span><span class="en" lang="en">When the <span class="nb">Qur’an</span> <em>Builds a Sentence</em></span></h1>
+  <h1><span class="ms">Keindahan <span class="nb">Al-Quran</span> <em>pada Kepelbagaian Binaan Ayat</em></span><span class="en" lang="en">The Beauty of the <span class="nb">Qur’an</span> <em>in the Variety of Its Sentence Structures</em></span></h1>
   <div class="ar arj">الْجُمْلَةُ الِاسْمِيَّةُ وَالْفِعْلِيَّةُ</div>
   <p class="sub"><span class="ms"><b>Ayat kata nama &amp; ayat kata kerja</b> (Jumlah Ismiyyah &amp; Fi‘liyyah)<br>Satu sesi mengenal dua rupa ayat dalam Kalam Allah, dan makna di sebalik setiap satunya.</span><span class="en" lang="en"><b>Nominal &amp; verbal sentences</b> (Jumlah Ismiyyah &amp; Fi‘liyyah)<br>One session on the two shapes of a sentence in the Speech of Allah, and the meaning behind each.</span></p>
   <noscript><style>#bBuka{display:none}#kulit .kaki{margin-top:8px}#kulit .bulat{display:none}</style><p style="position:relative;margin:16px 30px 0;color:#fff;background:#9a3412;padding:10px 14px;border-radius:10px">E-book ini memerlukan JavaScript. Sila buka dalam pelayar seperti Chrome atau Safari (bukan pratonton WhatsApp).<br><span lang="en">This e-book needs JavaScript. Please open it in a browser such as Chrome or Safari (not the WhatsApp preview).</span></p></noscript>
@@ -621,7 +621,7 @@ $('#laciSenarai').innerHTML=P.map((p,i)=>`<button data-g="${i}">${T(p.dataset.t,
 function pergi(i){$('#bBalik').hidden=true;n=Math.max(0,Math.min(P.length-1,i));LS.set('ajm-n',n);LS.set('ajm-y',0);P.forEach((p,j)=>p.classList.toggle('on',j==n));
  document.body.classList.toggle('kulit',n==0);$('#maju i').style.width=(n/(P.length-1)*100)+'%';
  $('#kira').textContent=`${n} / ${P.length-1}`;$('#bSblm').disabled=n==0;$('#bLps').disabled=n==P.length-1;
- $('#tajukBar').innerHTML=T((innerWidth>620?'Apabila Al-Quran Membina Ayat · ':'')+P[n].dataset.t,(innerWidth>620?'When the Qur’an Builds a Sentence · ':'')+(P[n].dataset.te||P[n].dataset.t));$$('#laciSenarai button').forEach((b,j)=>b.classList.toggle('kini',j==n));
+ $('#tajukBar').innerHTML=T((innerWidth>620?'Keindahan Al-Quran pada Kepelbagaian Binaan Ayat · ':'')+P[n].dataset.t,(innerWidth>620?'The Beauty of the Qur’an in the Variety of Its Sentence Structures · ':'')+(P[n].dataset.te||P[n].dataset.t));$$('#laciSenarai button').forEach((b,j)=>b.classList.toggle('kini',j==n));
  $('#laci').classList.remove('on');window.scrollTo(0,0);tanda()}
 /* ingat halaman pada alamat (#hlm) supaya butang Kembali telefon pulang ke tempat yang sama */
 function tanda(y){try{history.replaceState(null,'','#hlm'+n+(y?'-'+y:''))}catch(e){}}
@@ -633,7 +633,7 @@ $('#bLaci').onclick=()=>$('#laci').classList.add('on');$('#laci').onclick=e=>{if
 document.addEventListener('keydown',e=>{if(/TEXTAREA|INPUT/.test(e.target.tagName))return;if(e.key=='Escape')$('#laci').classList.remove('on');if($('#laci').classList.contains('on'))return;if(e.key=='ArrowRight')pergi(n+1);if(e.key=='ArrowLeft')pergi(n-1)});
 $('#bTutup').onclick=()=>$('#laci').classList.remove('on');
 /* bahasa: BM / EN (pautan ?lang=en membuka terus dalam bahasa Inggeris) */
-function bahasa(e){document.body.classList.toggle('eng',e);document.documentElement.lang=e?'en':'ms';document.title=e?'When the Qur’an Builds a Sentence':'Apabila Al-Quran Membina Ayat';LS.set('ajm-lang',e?'en':'ms');
+function bahasa(e){document.body.classList.toggle('eng',e);document.documentElement.lang=e?'en':'ms';document.title=e?'The Beauty of the Qur’an in the Variety of Its Sentence Structures':'Keindahan Al-Quran pada Kepelbagaian Binaan Ayat';LS.set('ajm-lang',e?'en':'ms');
  $$('.bhs button').forEach(b=>b.classList.toggle('kini',(b.dataset.l=='en')==e));
  $('#catatan').placeholder=e?'Example: ‘All praise belongs only to Allah’ — this week I want to praise Allah when...':'Contoh: ‘Segala puji tertentu bagi Allah’ — minggu ini saya mahu memuji Allah ketika...';
  $('#bLaci').setAttribute('aria-label',e?'Contents':'Kandungan');$('#bTutup').setAttribute('aria-label',e?'Close':'Tutup')}
